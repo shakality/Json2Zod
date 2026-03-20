@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | JSON to Zod Schema Converter</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --accent: #00ff88;
+            --accent-glow: rgba(0, 255, 136, 0.15);
+            --bg-dark: #050505;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --font-display: 'Outfit', sans-serif;
+        }
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-dark); 
+            color: #ffffff;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 0% 0%, rgba(0, 255, 136, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 100% 100%, rgba(0, 209, 255, 0.05) 0%, transparent 50%);
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("https://grainy-gradients.vercel.app/noise.svg");
+            opacity: 0.2;
+            pointer-events: none;
+            z-index: 9999;
+            filter: contrast(150%) brightness(100%);
+        }
+
+        .glass { 
+            background: var(--glass-bg); 
+            backdrop-filter: blur(24px) saturate(180%); 
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .nav-link {
+            position: relative;
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: rgba(255,255,255,0.5);
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover { color: #fff; }
+        .nav-link.active { color: var(--accent); }
+
+        .hero-title {
+            font-family: var(--font-display);
+            line-height: 0.85;
+            letter-spacing: -0.04em;
+        }
+        
+        .glow-text {
+            background: linear-gradient(to bottom, #fff 40%, rgba(255,255,255,0.4));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 px-8 py-6">
+        <div class="max-w-[1400px] mx-auto glass rounded-full px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 group cursor-pointer" onclick="window.location.href='index.html'">
+                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center font-black text-black">Z</div>
+                <span class="text-xl font-black tracking-tighter uppercase">JSON2Zod</span>
+            </div>
+            <div class="hidden md:flex space-x-12">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <button class="text-[10px] font-black uppercase tracking-widest text-emerald-400">v2.0.26</button>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-[1400px] mx-auto px-8 py-32 w-full">
+        <div class="mb-40">
+            <h1 class="hero-title text-[10vw] font-black mb-12 glow-text uppercase">Terms of Service</h1>
+            <p class="text-white/40 text-2xl font-light leading-tight tracking-tight max-w-2xl">
+                By using JSON2Zod, you agree to these simple, <span class="text-white font-medium">developer-friendly</span> terms.
+            </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto glass p-20 rounded-[4rem] space-y-16">
+            <section class="space-y-8">
+                <h2 class="text-3xl font-black tracking-tight">Acceptance of Terms</h2>
+                <p class="text-white/40 leading-relaxed text-lg">
+                    By accessing and using JSON2Zod, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our service.
+                </p>
+            </section>
+
+            <section class="space-y-8">
+                <h2 class="text-3xl font-black tracking-tight">Use of Service</h2>
+                <p class="text-white/40 leading-relaxed text-lg">
+                    JSON2Zod is provided as a free tool for developers. You may use it for personal or commercial purposes. You agree not to use the service for any illegal or unauthorized purpose.
+                </p>
+            </section>
+
+            <section class="space-y-8">
+                <h2 class="text-3xl font-black tracking-tight">Disclaimer of Warranty</h2>
+                <p class="text-white/40 leading-relaxed text-lg">
+                    The service is provided "as is" and "as available" without any warranty of any kind. We do not guarantee that the service will be uninterrupted, error-free, or that the generated schemas will be perfect for your specific use case.
+                </p>
+            </section>
+
+            <section class="space-y-8">
+                <h2 class="text-3xl font-black tracking-tight">Limitation of Liability</h2>
+                <p class="text-white/40 leading-relaxed text-lg">
+                    JSON2Zod and its creators shall not be liable for any direct, indirect, incidental, special, or consequential damages resulting from the use or inability to use the service.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass py-40 px-12 border-t border-white/5 mx-8 mb-8 rounded-[4rem]">
+        <div class="max-w-[1400px] mx-auto grid md:grid-cols-4 gap-32">
+            <div class="col-span-2">
+                <div class="flex items-center space-x-4 mb-12">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center font-black text-black">Z</div>
+                    <span class="text-4xl font-black text-white tracking-tighter uppercase">JSON2Zod</span>
+                </div>
+                <p class="text-white/30 max-w-sm text-2xl font-light leading-tight">
+                    Empowering developers with the next generation of web tools. Fast, secure, and always free.
+                </p>
+            </div>
+            <div>
+                <h5 class="text-white/20 font-black mb-10 uppercase tracking-[0.5em] text-[10px]">Resources</h5>
+                <ul class="space-y-6 text-white/40 font-bold text-sm uppercase tracking-widest">
+                    <li><a href="index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                    <li><a href="about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                    <li><a href="contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-white/20 font-black mb-10 uppercase tracking-[0.5em] text-[10px]">Legal</h5>
+                <ul class="space-y-6 text-white/40 font-bold text-sm uppercase tracking-widest">
+                    <li><a href="privacy-policy.html" class="hover:text-emerald-400 transition-colors">Privacy</a></li>
+                    <li><a href="terms.html" class="hover:text-emerald-400 transition-colors">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
